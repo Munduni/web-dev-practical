@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head><title>Book - KJ EXPRESS</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<nav>
+    <b>KJ EXPRESS</b><a href="index.html">Home</a><a href="about.html">About & Routes</a>
+    <a href="booking.html">Book Now</a><a href="bookings.html">My Bookings</a>
+</nav>
+<header><h1>Book Your Seat💺</h1><p>Fill the form, pick a seat, confirm</p></header>
+<div class="main">
+<div class="card">
+<label>Full Name</label><input type="text" id="name" placeholder="e.g. Outa Brian">
+<label>Phone Number</label><input type="text" id="phone" placeholder="0774707771">
+<label>Route</label>
+<select id="route" onchange="calculateFare()">
+<option value="Soroti to Kampala">Soroti to Kampala</option>
+<option value="Kampala to Soroti">Kampala to Soroti</option>
+<option value="Soroti to Mbale">Soroti to Mbale</option>
+<option value="Soroti to Kumi">Soroti to Kumi</option>
+<option value="Soroti to Lira">Soroti to Lira</option>
+ <option value="Kaberamaido to Soroti">Kaberamaido to Soroti</option>
+</select>
+<label>Travel Date</label><input type="date" id="date">
+<label>Departure Time</label><select id="time"><option>7:00 AM</option><option>9:00 AM</option></select>
+<h3>Fare: UGX <span id="fare">45000</span></h3>
+<h3>Select Seat</h3><div class="seats" id="seats"></div>
+<p>Selected Seat: <b id="selectedSeat">None</b></p>
+<button onclick="bookTicket()">Confirm Booking</button>
+</div></div>
+<script src="script.js">
+
+</script>
+</body>
+<footer>
+  <p>&copy; 2026 KJ EXPRESS🚌. All rights reserved.</p>
+</footer>
+</html>

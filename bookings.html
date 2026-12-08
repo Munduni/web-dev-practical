@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Bookings - KJ EXPRESS</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+<nav>
+    <b>KJ EXPRESS</b>
+    <a href="index.html">Home</a>
+    <a href="about.html">About & Routes</a>
+    <a href="booking.html">Book Now</a>
+    <a href="bookings.html">My Bookings</a></nav>
+<header>
+    <h1>My Bookings🗸</h1>
+    <p>All bookings saved here</p>
+</header>
+<div class="main">
+<div class="card">
+<label>Search by Name</label>
+<input type="text" id="search" onkeyup="filterBookings()" placeholder="Type name...">
+<table>
+    <tr>
+        <th>Name</th><th>Route</th><th>Seat</th><th>Date</th><th>Fare</th>
+    </tr>
+    <tbody id="bookingsTable"></tbody></table>
+<h3>Total Bookings: <span id="totalBookings">0</span> | Total Money: UGX <span id="totalMoney">0</span></h3>
+<button onclick="clearBookings()" class="red">Clear All Bookings</button>
+</div></div>
+<script src="script.js"></script></body>
+<footer>
+  <p>&copy; 2026 KJ EXPRESS🚌. All rights reserved.</p>
+</footer>
+</html>
